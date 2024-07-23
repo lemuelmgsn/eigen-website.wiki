@@ -2,7 +2,7 @@ Welcome to the eigen-website wiki!
 
 Dit is een Repo waar ik me eigen website wil maken.
 
-Het concept van deze website is om je eigen kleren op de website te kunnen posten en vervolgens met een carousel/sliders je eigen outifts te maken en op te slaan in favorieten/
+Het concept van deze website is om je eigen kleren op de website te kunnen posten en vervolgens met een carousel/sliders je eigen outifts te maken en op te slaan in favorieten.
 
 hierbij heb je dan de volgende categorien met de bijbehorende data:
 
