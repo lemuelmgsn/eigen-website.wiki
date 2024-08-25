@@ -1,6 +1,6 @@
 ## 2.5.2 
 
-Tijdens het maken van dit project had ik moeite met het filteren op een url. Hiervoor had ik de onderstaande bron gebruikt en is het me uiteindelijk gelukt. Hier laat ik zien dat ik de bron die ik heb gevonden deel met mijn mede-studenten die mogelijk ook moeite hebben hiermee.
+Tijdens en vóór het maken van dit project had ik moeite met het filteren op een url. Hiervoor had ik de onderstaande bron gevonden en gebruikt en is het me uiteindelijk gelukt om alle kledingstukken apart te tonen in een JSON bestand. Hier laat ik zien dat ik de bron die ik heb gevonden en gebruikt deel met mijn mede-studenten die mogelijk ook moeite hebben hiermee.
 
 <img src="https://github.com/user-attachments/assets/4e4b3138-ab77-42fa-ba7f-b28337820856" width="900" height="500">
 
